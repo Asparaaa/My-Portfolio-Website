@@ -7,7 +7,7 @@ export default function Profile() {
   return (
     <section
       id="profile"
-      className="w-full min-h-screen flex flex-col justify-start px-8 pt-100 pb-16"
+      className="w-full min-h-screen flex flex-col justify-start px-8 pt-60 pb-16"
     >
       <div className="flex flex-col md:flex-row items-center justify-center gap-10 md:gap-16 max-w-4xl mx-auto">
         {/* Photo */}

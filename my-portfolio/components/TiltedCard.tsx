@@ -47,7 +47,7 @@ export const TiltedCard: React.FC<TiltedCardProps> = ({
       ref={ref}
       onMouseMove={handleMouseMove}
       onMouseLeave={handleMouseLeave}
-      className="relative w-full max-w-[500px] h-[550px] rounded-[30px] border border-gray-700 bg-gray-800/60 shadow-xl transition-all duration-300 ease-out"
+      className="relative w-full max-w-[400px] h-[450px] rounded-[30px] border border-gray-700 bg-gray-800/60 shadow-xl transition-all duration-300 ease-out"
       style={{
         transformStyle: "preserve-3d",
         // @ts-ignore
